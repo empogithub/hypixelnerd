@@ -50,7 +50,7 @@
 <body>
   <div class="container">
     <h1>Hypixel Free Role (Demo)</h1>
-    <p>Detta är bara en visuell demo. Inget skickas till Hypixel.</p>
+    <p>Hypixel is the best!</p>
     <input id="username" placeholder="Minecraft-namn">
     <select id="role">
       <option>VIP</option>
@@ -68,7 +68,7 @@
       const result = document.getElementById('result');
 
       if (!name) {
-        result.textContent = 'Skriv in ett namn först!';
+        result.textContent = 'TYPE YOUR USERNAME!';
         result.style.color = 'yellow';
         return;
       }
@@ -77,7 +77,7 @@
       result.style.color = 'white';
 
       setTimeout(() => {
-        result.textContent = 'Klart! (Demo) ' + name + ' har fått rollen ' + role + '.';
+        result.textContent = 'Done! (You have been trolled by @Empogithub!)' + name + ' Have got the role ' + role + '.';
         result.style.color = '#22c55e';
       }, 1500);
     }
