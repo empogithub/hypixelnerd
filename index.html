@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hypixel — Free Role Demo</title>
+  <style>
+    :root{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --accent:#8b5cf6;
+      --muted:#9aa4b2;
+      --success:#22c55e;
+      --danger:#ef4444;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:Inter,system-ui,Segoe UI,Roboto,"Helvetica Neue",Arial;
+      background:linear-gradient(180deg,#071024 0%,var(--bg) 100%);
+      color:#e6edf3;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      min-height:100vh;
+      padding:24px;
+    }
+    .card{
+      width:100%;
+      max-width:760px;
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border-radius:12px;
+      box-shadow: 0 8px 30px rgba(2,6,23,0.6);
+      padding:28px;
+      border: 1px solid rgba(255,255,255,0.03);
+    }
+    header{
+      display:flex;
+      gap:16px;
+      align-items:center;
+    }
+    .logo{
+      width:56px;height:56px;border-radius:10px;
+      background:linear-gradient(135deg,var(--accent),#06b6d4);
+      display:flex;align-items:center;justify-content:center;
+      font-weight:700;color:#041023;font-size:20px;
+      box-shadow: 0 6px 18px rgba(139,92,246,0.15);
+    }
+    h1{margin:0;font-size:20px}
+    p.lead{margin:6px 0 18px;color:var(--muted);font-size:14px}
+    form{display:grid;gap:12px}
+    label{font-size:13px;color:var(--muted)}
+    input[type="text"], select{
+      width:100%;
+      padding:10px 12px;
+      border-radius:8px;
+      border:1px solid rgba(255,255,255,0.04);
+      background:rgba(255,255,255,0.02);
+      color:inherit;
+      font-size:15px;
+    }
+    .row{display:flex;gap:12px}
+    .row > *{flex:1}
+    .btn{
+      display:inline-flex;gap:8px;align-items:center;justify-content:center;
+      padding:10px 14px;border-radius:10px;border:0;
+      background:linear-gradient(90deg,var(--accent),#06b6d4);
+      color:#041023;font-weight:600;cursor:pointer;font-size:15px;
+      box-shadow: 0 8px 20px rgba(11,12,20,0.35);
+    }
+    .note{
+      font-size:13px;color:var(--muted);margin-top:6px;
+      background:linear-gradient(180deg, rgba(255,255,255,0.01), transparent);
+      padding:8px;border-radiu
